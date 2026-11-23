@@ -6,6 +6,10 @@ Notes:
 (2.) Remember to do `npx -y pagefind --site docs` before deployment
 -->
 
+## 23 Nov 2026 -- v.5.4.1
+
+* Corrected `.translate-0` to have `translate3d(0, 0, 0);`
+
 ## 13 Nov 2025 -- v.5.4.0
 
 * Set spacing (for margin, padding, and flexbox/grid gap) using CSS variables instead of Sass variables.

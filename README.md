@@ -20,7 +20,7 @@ Install via Git: [https://github.com/codebase-frontend-library/codebase-5.git](h
 
 ***
 
-* Current version: 5.4.0 -- see [changelog](https://github.com/codebase-frontend-library/codebase-5/blob/main/CHANGELOG.md)
+* Current version: 5.4.1 -- see [changelog](https://github.com/codebase-frontend-library/codebase-5/blob/main/CHANGELOG.md)
 * CSS file size: 102 KB
 * Licence: MIT
 * Developer: Simon Padbury
